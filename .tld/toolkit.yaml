@@ -1,0 +1,12 @@
+tld:
+  version: ">=2.0,<3"
+  extends: privacyfence/.github/tld/profile-base.yaml@5515f5de81e9ea9161fe3967e70d46bc46697b3e  # v1
+project:
+  name: privacyfence .github
+git:
+  main_branch: main
+verify:
+  fast:
+    - git diff --check origin/main...HEAD
+  dod:
+    - git diff --check origin/main...HEAD
